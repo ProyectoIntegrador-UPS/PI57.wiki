@@ -7,8 +7,9 @@ La estructura general del programa. Para una aplicación que funciona en el disc
 
 ## Herramientas Usadas
 
+Se utilizaron softwares especializados en la codificación, almacenamiento y muestra de datos específicos con los siguientes programas:
+
 ### Sistemas de Información 
-Se utilizaron softwares especializados en la codificación de lenguajes específicos con los siguientes programas:
 
 `WildFly 12.0`
 
@@ -19,5 +20,15 @@ Se utilizaron softwares especializados en la codificación de lenguajes específ
 `Planner` u `Office 365`
 
 ### Software Libre
+
 `GitHub`
 
+### Gestión de Base de Datos
+
+`Postgres`
+
+`Pentaho Report Designer`
+
+`Pentaho Data Integration`
+
+`Power Architect`
