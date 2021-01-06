@@ -4,3 +4,8 @@ Las variables y constantes de programa, y cómo se utilizan en la aplicación.
 La estructura general del programa. Para una aplicación que funciona en el disco rígido, quizás sea necesario describir los módulos individuales y las librerías del programa, mientras que para una aplicación de internet, quizás sea necesario describir qué páginas utilizan cuáles archivos.)
 
 ## Publicación científica sobre "Covid-19"
+
+# Herramientas Usadas
+
+ `github-markup`
+
