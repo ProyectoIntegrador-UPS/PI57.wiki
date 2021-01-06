@@ -2,5 +2,5 @@
 Funciones y subrutinas. Esto incluye una explicación de lo que hace cada subrutina o función, incluyendo los alcances de sus valores de entrada y de salida.
 Las variables y constantes de programa, y cómo se utilizan en la aplicación.
 La estructura general del programa. Para una aplicación que funciona en el disco rígido, quizás sea necesario describir los módulos individuales y las librerías del programa, mientras que para una aplicación de internet, quizás sea necesario describir qué páginas utilizan cuáles archivos.)
-# Creación del Proyecto 
+
 ## Publicación científica sobre "Covid-19"
