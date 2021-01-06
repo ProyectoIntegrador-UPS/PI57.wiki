@@ -11,17 +11,17 @@ Se utilizaron softwares especializados en la codificación, almacenamiento y mue
 
 ### Sistemas de Información 
 
-`WildFly 12.0`
+- `WildFly 12.0` es un servidor de aplicaciones Java EE de código abierto implementado en Java puro, más concretamente la especificación Java EE.
 
-`Eclipse JEE`
+- `Eclipse JEE` siendo una plataforma de software compuesto por un conjunto de herramientas de programación de código abierto multiplataforma para desarrollar el proyecto.
 
-`Draw.io`
+- `Draw.io` herramienta utilizada para la creación de los diferentes casos de uso, modelo y prototipo.
 
-`Planner` u `Office 365`
+- `Planner` u `Office 365` nos brindó una solución completa para la gestión de tareas y trabajos del proyecto. La herramienta nos permitió organizar equipos de trabajo y distribuir cada una de las tareas a cada integrante.
 
 ### Software Libre
 
-`GitHub`
+- `GitHub` permitió trabajar en colaboración con los demás integrantes del proyecto, sean que se encuentren en otro ordenador, ciudad o país, así planificando el proyecto y el seguimiento del mismo
 
 ### Gestión de Base de Datos
 
