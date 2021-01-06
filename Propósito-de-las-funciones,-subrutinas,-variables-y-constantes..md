@@ -14,14 +14,14 @@ Algunos lenguajes de programación, como Java y la infraestructura digital (fram
 
 ## Aprendizajes
 ```
-* Comprende las etapas del ciclo de vida de desarrollo de un sistema.
-* Entiende los elementos de la pos implementación.
-* Convierte el software en una herramienta de implementación, con marco 
+• Comprende las etapas del ciclo de vida de desarrollo de un sistema.
+• Entiende los elementos de la pos implementación.
+• Convierte el software en una herramienta de implementación, con marco 
 de desarrollo y resultados.
-* Entiende las implicaciones legales y las ventajas competitivas del uso 
+• Entiende las implicaciones legales y las ventajas competitivas del uso 
 del software libre en entornos privados y empresariales.
-* Propone el diseño de un DataWarehouse.
-* Conoce el proceso de ETL de información de diferentes fuentes.
-* Implementa varios mecanismos para presentar la información contenida en 
-un datawarehouse
+• Propone el diseño de un DataWarehouse.
+• Conoce el proceso de ETL de información de diferentes fuentes.
+• Implementa varios mecanismos para presentar la información contenida en 
+un datawarehouse.
 ```
