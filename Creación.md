@@ -9,9 +9,13 @@ La estructura general del programa. Para una aplicación que funciona en el disc
 
 ### Sistemas de Información 
 Se utilizaron softwares especializados en la codificación de lenguajes específicos con los siguientes programas:
+
 `WildFly 12.0`
+
 `Eclipse JEE`
+
 `Draw.io`
+
 `Planner` u `Office 365`
 
 ### Software Libre
