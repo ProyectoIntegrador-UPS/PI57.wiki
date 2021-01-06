@@ -25,10 +25,10 @@ Se utilizaron softwares especializados en la codificación, almacenamiento y mue
 
 ### Gestión de Base de Datos
 
-`Postgres`
+- `Postgres`  es un sistema de código abierto de administración de bases de datos del tipo relacional, que nos ayudó en la creación de la misma, aunque también es posible ejecutar consultas que sean no relaciones.
 
-`Pentaho Report Designer`
+- `Pentaho Report Designer` es una multiplataforma, que nos permitió crear informes estáticos o con datos dinámicos a partir de filtros.
 
-`Pentaho Data Integration`
+- `Pentaho Data Integration` como su propio nombre indica (Extract, Transform, Load), nos permitió la extracción de datos de diferentes fuentes, transformar dichos datos y cargarlos en diferentes destinos.
 
-`Power Architect`
+- `Power Architect` permitió a los usuarios de la herramienta ingeniería inversa de bases de datos existentes, realizar perfiles de datos en bases de datos de origen y generar automáticamente los metadatos de ETL.
