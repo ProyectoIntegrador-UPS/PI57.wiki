@@ -7,7 +7,9 @@ Algunos lenguajes de programación, como Java y la infraestructura digital (fram
 ## Objetivos del Proyecto
 
 • Que el estudiante aplique el ciclo de desarrollo del software a un problema real.
+
 • Conocer las características y ventajas del software libre para utilizarlas en el desarrollo de aplicaciones integradas.
+
 • Realizar el análisis, diseño, e implementación de un almacén de datos que sirva de base para la generación de reportes para la ayuda en la toma de decisiones
 
 ## Aprendizajes
