@@ -2,22 +2,28 @@ Welcome to the PI57 wiki!
 # DOCUMENTACION DEL PROYECTO INTEGRADOR DE SOFTWARE LIBRE
 Una buena documentación de software, ya sea un documento de especificaciones para programadores y ensayadores, un documento técnico para usuarios internos, o manuales de software y documentos de ayuda para usuarios finales, ayuda a que la persona que trabaja con el software entienda sus características y funciones. Una buena documentación de usuario es específica, concisa, y relevante, y le brinda toda la información importante a la persona que utiliza el software. A continuación se presenta nuestra documentación de software para usuarios técnicos y usuarios finales.
 
-## Integrantes
-##Lomas Alvaro
-#Educación Primaria:
-Escuela Mentes Geniales, Unidad Educativa Emaus de Fe y Alegria
-#Educación Secundaria:
+## INTEGRANTES
+## Lomas Alvaro
+`Educación Primaria:`
+Escuela Mentes Geniales, Unidad Educativa Emaus de Fe y Alegria.
+
+`Educación Secundaria:`
 Unidad Educativa Juan Pio Montufar
-#Educación Superior:
+
+`Educación Superior:`
 Universidad Politécnica Salesiana
-#Otros Estudios:`asf`
-       	-Inglés Certificación B1 - Instituto de Idiomas Salesiana
-        -Certificación Cisco Packet Tracer
-        -Certificación Udemy EDX Matlab
+
+`Otros Estudios:
+
+       	- Inglés Certificación B1 - Instituto de Idiomas Salesiana
+
+        - Certificación Cisco Packet Tracer
+
+        - Certificación Udemy EDX Matlab`
 #PROGRAMAS
 -Excel
--Oracle</p:outputLabel>
--Matlab</p:outputLabel>
+-Oracle
+-Matlab
 #LENGUAJES DE PROGRAMACION
 -Java
 -Phyton
@@ -39,8 +45,8 @@ Universidad Politécnica Salesiana
         -Certificación Cisco Packet Tracer  
 #PROGRAMAS
 -Excel
--Oracle</p:outputLabel>
--Matlab</p:outputLabel>
+-Oracle
+-Matlab
 #LENGUAJES DE PROGRAMACION
 -Java
 -Phyton
@@ -61,8 +67,8 @@ Universidad Politécnica Salesiana
         -Portugués Certificación A2 - Instituto Brasileiro-Ecuatoriano de Cultura 
 #PROGRAMAS
 -Excel
--Oracle</p:outputLabel>
--Matlab</p:outputLabel>
+-Oracle
+-Matlab
 #LENGUAJES DE PROGRAMACION
 -Java
 -Phyton
@@ -83,8 +89,8 @@ Universidad Politécnica Salesiana
         -NetAcad Accessibility Online Resource - Netacad Cisco Course
 #PROGRAMAS
 -Excel
--Oracle</p:outputLabel>
--Matlab</p:outputLabel>
+-Oracle
+-Matlab
 #LENGUAJES DE PROGRAMACION
 -Java
 -Phyton
