@@ -4,4 +4,3 @@ Una buena documentación de software, ya sea un documento de especificaciones pa
 
 ## Integrantes
 
-![jkkj](https://www.facebook.com/photo/?fbid=1698452663584807&set=a.388305831266170)
